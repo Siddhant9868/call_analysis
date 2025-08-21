@@ -1,0 +1,1887 @@
+
+=== Processing 5831916.mp3 ===
+[llm] step=step1_qna attempt=1 tok_in=2355 tok_out=1024 t_ms=22625
+✓ Step 1 completed for 5831916.mp3
+  - Questions answered: 10/10
+[llm] step=step2_per_q attempt=1 tok_in=2818 tok_out=799 t_ms=7112
+✓ Step 2 completed for 5831916.mp3
+  - Questions with issues: 2/10
+[llm] step=step3_numeric attempt=1 tok_in=1239 tok_out=141 t_ms=2838
+✓ Step 3 completed for 5831916.mp3
+  - Swap time: 10 min
+[llm] step=step4_synthesis attempt=1 tok_in=2079 tok_out=396 t_ms=4536
+✓ Step 4 completed for 5831916.mp3
+  - Overall sentiment: negative
+  - Happy: False
+  - Orders done: 4
+  - Problems found: 4
+[llm] step=feature_requests attempt=1 tok_in=1939 tok_out=19 t_ms=1754
+✓ Feature requests extracted: 0
+Feature requests: {
+  "call_id": "5831916.mp3",
+  "feature_requests": []
+}
+=== 5831916.mp3 processing complete ===
+
+
+=== Processing 8445509.mp3 ===
+[llm] step=step1_qna attempt=1 tok_in=1791 tok_out=709 t_ms=6428
+✓ Step 1 completed for 8445509.mp3
+  - Questions answered: 7/10
+[llm] step=step2_per_q attempt=1 tok_in=2546 tok_out=677 t_ms=4902
+✓ Step 2 completed for 8445509.mp3
+  - Questions with issues: 0/10
+[llm] step=step3_numeric attempt=1 tok_in=1173 tok_out=132 t_ms=2137
+✓ Step 3 completed for 8445509.mp3
+  - Swap time: 2 min
+[llm] step=step4_synthesis attempt=1 tok_in=1995 tok_out=221 t_ms=3672
+✓ Step 4 completed for 8445509.mp3
+  - Overall sentiment: positive
+  - Happy: True
+  - Problems found: 0
+[llm] step=feature_requests attempt=1 tok_in=1371 tok_out=19 t_ms=908
+✓ Feature requests extracted: 0
+Feature requests: {
+  "call_id": "8445509.mp3",
+  "feature_requests": []
+}
+=== 8445509.mp3 processing complete ===
+
+
+=== Processing 8722180.mp3 ===
+[llm] step=step1_qna attempt=1 tok_in=1735 tok_out=636 t_ms=6791
+✓ Step 1 completed for 8722180.mp3
+  - Questions answered: 6/10
+[llm] step=step2_per_q attempt=1 tok_in=2465 tok_out=673 t_ms=6097
+✓ Step 2 completed for 8722180.mp3
+  - Questions with issues: 0/10
+[llm] step=step3_numeric attempt=1 tok_in=1127 tok_out=116 t_ms=1511
+✓ Step 3 completed for 8722180.mp3
+  - Swap time: None min
+[llm] step=step4_synthesis attempt=1 tok_in=1975 tok_out=309 t_ms=3363
+✓ Step 4 completed for 8722180.mp3
+  - Overall sentiment: positive
+  - Happy: True
+  - Problems found: 0
+[llm] step=feature_requests attempt=1 tok_in=1315 tok_out=19 t_ms=1524
+✓ Feature requests extracted: 0
+Feature requests: {
+  "call_id": "8722180.mp3",
+  "feature_requests": []
+}
+=== 8722180.mp3 processing complete ===
+
+
+=== Processing 881206.mp3 ===
+[llm] step=step1_qna attempt=1 tok_in=1944 tok_out=619 t_ms=5513
+✓ Step 1 completed for 881206.mp3
+  - Questions answered: 7/10
+[llm] step=step2_per_q attempt=1 tok_in=2455 tok_out=695 t_ms=5624
+✓ Step 2 completed for 881206.mp3
+  - Questions with issues: 1/10
+[llm] step=step3_numeric attempt=1 tok_in=1118 tok_out=121 t_ms=1720
+✓ Step 3 completed for 881206.mp3
+  - Swap time: None min
+[llm] step=step4_synthesis attempt=1 tok_in=2002 tok_out=375 t_ms=3738
+✓ Step 4 completed for 881206.mp3
+  - Overall sentiment: positive
+  - Happy: True
+  - Problems found: 2
+[llm] step=feature_requests attempt=1 tok_in=1524 tok_out=18 t_ms=1769
+✓ Feature requests extracted: 0
+Feature requests: {
+  "call_id": "881206.mp3",
+  "feature_requests": []
+}
+=== 881206.mp3 processing complete ===
+
+
+=== Processing 8863425.mp3 ===
+[llm] step=step1_qna attempt=1 tok_in=2242 tok_out=831 t_ms=8589
+✓ Step 1 completed for 8863425.mp3
+  - Questions answered: 10/10
+[llm] step=step2_per_q attempt=1 tok_in=2655 tok_out=688 t_ms=6082
+✓ Step 2 completed for 8863425.mp3
+  - Questions with issues: 0/10
+[llm] step=step3_numeric attempt=1 tok_in=1129 tok_out=139 t_ms=2790
+✓ Step 3 completed for 8863425.mp3
+  - Swap time: 2 min
+[llm] step=step4_synthesis attempt=1 tok_in=2014 tok_out=242 t_ms=2760
+✓ Step 4 completed for 8863425.mp3
+  - Overall sentiment: positive
+  - Happy: True
+  - Orders done: 28
+  - Problems found: 0
+[llm] step=feature_requests attempt=1 tok_in=1800 tok_out=19 t_ms=939
+✓ Feature requests extracted: 0
+Feature requests: {
+  "call_id": "8863425.mp3",
+  "feature_requests": []
+}
+=== 8863425.mp3 processing complete ===
+
+
+
+=== STEP 1 (Q&A mapped) ===
+{
+  "call_id": "5831916.mp3",
+  "city_raw": "Bangalore",
+  "city_normalized": "bangalore",
+  "qa": [
+    {
+      "q_id": 1,
+      "label": "Bike",
+      "answer_text": "He is riding a Yulu bike, Yulu's electric bike. Yes, they are running the electric bulb of Yulu. It is not working right now, it is currently running. It's not working right now, it's still stuck. The problem is that he has driven the car for 200 or 200 kilometers. Yes. The car broke down. I drove the bike for 200 kilometers, and now the bike has stopped working. It is closed.",
+      "status": "answered",
+      "evidence_quotes": [
+        "He is riding a Yulu bike, Yulu's electric bike.",
+        "I drove the bike for 200 kilometers, and now the bike has stopped working. It is closed."
+      ]
+    },
+    {
+      "q_id": 2,
+      "label": "Battery Swap",
+      "answer_text": "You have to book a token and change the battery. If you book a rogan, it means you have to change the battery. Do you know how to change the battery? You can change the battery. Whenever you need to swap the battery, you have to book a token. Yes, I will do it. Okay, when you go to book a token and change your battery, how much time does it take to change the battery? It might take 10 minutes. Oh, sometimes it happens that even the shopkeeper is not there.",
+      "status": "answered",
+      "evidence_quotes": [
+        "It might take 10 minutes.",
+        "sometimes it happens that even the shopkeeper is not there."
+      ]
+    },
+    {
+      "q_id": 3,
+      "label": "App",
+      "answer_text": "Yes, I use that. Okay, is everyone understanding everything in the Yulu app? Is there no requirement for any other function? Is everyone understanding the app? Is there no requirement for any other function?",
+      "status": "answered",
+      "evidence_quotes": [
+        "Yes, I use that.",
+        "Is everyone understanding everything in the Yulu app?"
+      ]
+    },
+    {
+      "q_id": 4,
+      "label": "General feedback",
+      "answer_text": "Right now, I myself am not understanding this. I will understand, and then I will tell you.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Right now, I myself am not understanding this.",
+        "I will understand, and then I will tell you."
+      ]
+    },
+    {
+      "q_id": 5,
+      "label": "First delivery job?",
+      "answer_text": "You are doing it for the first time, right?",
+      "status": "answered",
+      "evidence_quotes": [
+        "You are doing it for the first time, right?"
+      ]
+    },
+    {
+      "q_id": 6,
+      "label": "Understand delivery work?",
+      "answer_text": "So, that's what I am trying to do.",
+      "status": "answered",
+      "evidence_quotes": [
+        "So, that's what I am trying to do."
+      ]
+    },
+    {
+      "q_id": 7,
+      "label": "Company name",
+      "answer_text": "Sewing.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Which company? Which company are you working in? Sewing."
+      ]
+    },
+    {
+      "q_id": 8,
+      "label": "Part/Full-time",
+      "answer_text": "Yes, it was like that, as one pleases.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Yes, it was like that, as one pleases."
+      ]
+    },
+    {
+      "q_id": 9,
+      "label": "Orders/day",
+      "answer_text": "I am trying to do three or four orders right now, just checking.",
+      "status": "answered",
+      "evidence_quotes": [
+        "I am trying to do three or four orders right now, just checking."
+      ]
+    },
+    {
+      "q_id": 10,
+      "label": "Why Yulu / How did you hear about Yulu",
+      "answer_text": "He doesn't have any tension, right? If he recharges it, it will work, otherwise it won't. Online calls, excellent.",
+      "status": "answered",
+      "evidence_quotes": [
+        "He doesn't have any tension, right? If he recharges it, it will work, otherwise it won't.",
+        "Online calls, excellent."
+      ]
+    }
+  ]
+}
+{
+  "call_id": "8445509.mp3",
+  "city_raw": "Bangalore city",
+  "city_normalized": "bangalore",
+  "qa": [
+    {
+      "q_id": 1,
+      "label": "Bike",
+      "answer_text": "Using a bike here is good.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Using a bike here is good."
+      ]
+    },
+    {
+      "q_id": 2,
+      "label": "Battery Swap",
+      "answer_text": "Ma'am, not much, just five to ten minutes. It takes time to go there. It takes five to ten minutes to go to the battery center over there, but it takes two minutes to sense. One, two minutes.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Ma'am, not much, just five to ten minutes.",
+        "it takes two minutes to sense. One, two minutes."
+      ]
+    },
+    {
+      "q_id": 3,
+      "label": "App",
+      "answer_text": "Using the Lulu app application is easy, sir. Yes Madam. I mean, it's not easy. It's easy, Madam.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Using the Lulu app application is easy, sir.",
+        "it's easy, Madam."
+      ]
+    },
+    {
+      "q_id": 4,
+      "label": "General feedback",
+      "answer_text": "No, no, it's okay, keep it.",
+      "status": "answered",
+      "evidence_quotes": [
+        "No, no, it's okay, keep it."
+      ]
+    },
+    {
+      "q_id": 5,
+      "label": "First delivery job?",
+      "answer_text": "I have driven a Tesla in Tulu, my friend says I have driven a Tesla.",
+      "status": "answered",
+      "evidence_quotes": [
+        "I have driven a Tesla in Tulu, my friend says I have driven a Tesla."
+      ]
+    },
+    {
+      "q_id": 6,
+      "label": "Understand delivery work?",
+      "answer_text": null,
+      "status": "missing",
+      "evidence_quotes": []
+    },
+    {
+      "q_id": 7,
+      "label": "Company name",
+      "answer_text": "I use Shiv.",
+      "status": "answered",
+      "evidence_quotes": [
+        "I use Shiv."
+      ]
+    },
+    {
+      "q_id": 8,
+      "label": "Part/Full-time",
+      "answer_text": "First time.",
+      "status": "answered",
+      "evidence_quotes": [
+        "First time."
+      ]
+    },
+    {
+      "q_id": 9,
+      "label": "Orders/day",
+      "answer_text": "I have taken this sound. I will have to see.",
+      "status": "partial",
+      "evidence_quotes": [
+        "I have taken this sound. I will have to see."
+      ]
+    },
+    {
+      "q_id": 10,
+      "label": "Why Yulu / How did you hear about Yulu",
+      "answer_text": "Madam, is this Idariya or Murugeshwariya or HCL?",
+      "status": "partial",
+      "evidence_quotes": [
+        "Madam, is this Idariya or Murugeshwariya or HCL?"
+      ]
+    }
+  ]
+}
+{
+  "call_id": "8722180.mp3",
+  "city_raw": "Bangalore city",
+  "city_normalized": "bangalore",
+  "qa": [
+    {
+      "q_id": 1,
+      "label": "Bike",
+      "answer_text": "Yes, Madam.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Is it easy to use a Yellow Bike? Yes, Madam."
+      ]
+    },
+    {
+      "q_id": 2,
+      "label": "Battery Swap",
+      "answer_text": "Yes, that's the thing.",
+      "status": "answered",
+      "evidence_quotes": [
+        "do you know how to book a token to swipe the battery? Yes, that's the thing."
+      ]
+    },
+    {
+      "q_id": 3,
+      "label": "App",
+      "answer_text": "Using the Yulr app application is easy.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Using the Yulr app application is easy."
+      ]
+    },
+    {
+      "q_id": 4,
+      "label": "General feedback",
+      "answer_text": null,
+      "status": "missing",
+      "evidence_quotes": []
+    },
+    {
+      "q_id": 5,
+      "label": "First delivery job?",
+      "answer_text": "we have done it before as well, sir. First thing to do.",
+      "status": "answered",
+      "evidence_quotes": [
+        "we have done it before as well, sir. First thing to do."
+      ]
+    },
+    {
+      "q_id": 6,
+      "label": "Understand delivery work?",
+      "answer_text": null,
+      "status": "missing",
+      "evidence_quotes": []
+    },
+    {
+      "q_id": 7,
+      "label": "Company name",
+      "answer_text": "Look.",
+      "status": "partial",
+      "evidence_quotes": [
+        "Which company do you currently work in for delivery? Look."
+      ]
+    },
+    {
+      "q_id": 8,
+      "label": "Part/Full-time",
+      "answer_text": "Again.",
+      "status": "partial",
+      "evidence_quotes": [
+        "Part-time or full-time? Again."
+      ]
+    },
+    {
+      "q_id": 9,
+      "label": "Orders/day",
+      "answer_text": "10-15 students are saying.",
+      "status": "answered",
+      "evidence_quotes": [
+        "How many orders are placed daily, sir? That means 10-15 students are saying."
+      ]
+    },
+    {
+      "q_id": 10,
+      "label": "Why Yulu / How did you hear about Yulu",
+      "answer_text": "I have a friend named Mullar.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Why did you choose Yulu Bike for the delivery job, and where did you get the information about Yulu Bike?"
+      ]
+    }
+  ]
+}
+{
+  "call_id": "881206.mp3",
+  "city_raw": "Bangalore",
+  "city_normalized": "bangalore",
+  "qa": [
+    {
+      "q_id": 1,
+      "label": "Bike",
+      "answer_text": "It runs just fine.",
+      "status": "answered",
+      "evidence_quotes": [
+        "It runs just fine."
+      ]
+    },
+    {
+      "q_id": 2,
+      "label": "Battery Swap",
+      "answer_text": null,
+      "status": "partial",
+      "evidence_quotes": [
+        "How long does it take to book the token and change the battery? ₹550."
+      ]
+    },
+    {
+      "q_id": 3,
+      "label": "App",
+      "answer_text": "sometimes the Yulu app, you know, works very slowly.",
+      "status": "answered",
+      "evidence_quotes": [
+        "sometimes the Yulu app, you know, works very slowly."
+      ]
+    },
+    {
+      "q_id": 4,
+      "label": "General feedback",
+      "answer_text": null,
+      "status": "missing",
+      "evidence_quotes": []
+    },
+    {
+      "q_id": 5,
+      "label": "First delivery job?",
+      "answer_text": "I am doing it for the first time.",
+      "status": "answered",
+      "evidence_quotes": [
+        "I am doing it for the first time."
+      ]
+    },
+    {
+      "q_id": 6,
+      "label": "Understand delivery work?",
+      "answer_text": "Yes, I have an idea.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Yes, I have an idea."
+      ]
+    },
+    {
+      "q_id": 7,
+      "label": "Company name",
+      "answer_text": "Swiggy.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Swiggy."
+      ]
+    },
+    {
+      "q_id": 8,
+      "label": "Part/Full-time",
+      "answer_text": "We do part-time.",
+      "status": "answered",
+      "evidence_quotes": [
+        "We do part-time."
+      ]
+    },
+    {
+      "q_id": 9,
+      "label": "Orders/day",
+      "answer_text": "₹110 to you.",
+      "status": "partial",
+      "evidence_quotes": [
+        "₹110 to you."
+      ]
+    },
+    {
+      "q_id": 10,
+      "label": "Why Yulu / How did you hear about Yulu",
+      "answer_text": "it doesn't require a license, and secondly, it can be done with less money",
+      "status": "answered",
+      "evidence_quotes": [
+        "it doesn't require a license, and secondly, it can be done with less money",
+        "My friends do it, so how will I know? I'll only know from my friends."
+      ]
+    }
+  ]
+}
+{
+  "call_id": "8863425.mp3",
+  "city_raw": "Bangalore",
+  "city_normalized": "bangalore",
+  "qa": [
+    {
+      "q_id": 1,
+      "label": "Bike",
+      "answer_text": "It's easy, ma'am. It's going well.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Is it easy for you to drive a Yulu bike? It's easy, ma'am.",
+        "How is the ride quality? How does the Yulu bike ride? It's going well."
+      ]
+    },
+    {
+      "q_id": 2,
+      "label": "Battery Swap",
+      "answer_text": "It takes one to two minutes, ma'am.",
+      "status": "answered",
+      "evidence_quotes": [
+        "How long does it take to book a token and change the battery? It takes one to two minutes, ma'am."
+      ]
+    },
+    {
+      "q_id": 3,
+      "label": "App",
+      "answer_text": "No, no.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Is everything understandable in the Yulu app? Is there no requirement for any other function in the Yulu app? No,"
+      ]
+    },
+    {
+      "q_id": 4,
+      "label": "General feedback",
+      "answer_text": "According to this, it is correct in this way. Okay. Correct.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Please tell me what feedback you will have regarding the Uno service. According to this, it is correct in this"
+      ]
+    },
+    {
+      "q_id": 5,
+      "label": "First delivery job?",
+      "answer_text": "First one. First time.",
+      "status": "answered",
+      "evidence_quotes": [
+        "is this your first time doing delivery work or have you done it before? First one. First time."
+      ]
+    },
+    {
+      "q_id": 6,
+      "label": "Understand delivery work?",
+      "answer_text": "Yes, yes.",
+      "status": "answered",
+      "evidence_quotes": [
+        "we know how to do the delivery work, what needs to be done, you have been told. Yes, yes."
+      ]
+    },
+    {
+      "q_id": 7,
+      "label": "Company name",
+      "answer_text": "Zomato",
+      "status": "answered",
+      "evidence_quotes": [
+        "which company is Blinkit working in now that Zomato is here? It is a war, it is a war. Zomato"
+      ]
+    },
+    {
+      "q_id": 8,
+      "label": "Part/Full-time",
+      "answer_text": "Right now, we do part-time, we do it full time.",
+      "status": "answered",
+      "evidence_quotes": [
+        "full time, part time? Right now, we do part-time, we do it full time."
+      ]
+    },
+    {
+      "q_id": 9,
+      "label": "Orders/day",
+      "answer_text": "28 in a day.",
+      "status": "answered",
+      "evidence_quotes": [
+        "how many orders do you get in a day? Like this, 28 in a day. 28."
+      ]
+    },
+    {
+      "q_id": 10,
+      "label": "Why Yulu / How did you hear about Yulu",
+      "answer_text": "it's normal here, right? There's a lot of traffic, that's why. There were thousands of people here before.",
+      "status": "answered",
+      "evidence_quotes": [
+        "Why did you choose Yulu Bhai for the delivery? In Hindu bikes, I mean, it's normal here, right? There's a",
+        "How did you find out about Yulu Bike? There were thousands of people here before."
+      ]
+    }
+  ]
+}
+
+
+=== STEP 2 (Per-question sentiment & tags) ===
+{
+  "call_id": "5831916.mp3",
+  "per_question": [
+    {
+      "q_id": 1,
+      "sentiment": "negative",
+      "issue_flag": true,
+      "severity": "major",
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "I drove the bike for 200 kilometers, and now the bike has stopped working. It is closed."
+      ]
+    },
+    {
+      "q_id": 2,
+      "sentiment": "neutral",
+      "issue_flag": true,
+      "severity": "moderate",
+      "meta_tags": [
+        "token_booking",
+        "swap_time",
+        "station_closed_lunch"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "It might take 10 minutes.",
+        "sometimes it happens that even the shopkeeper is not there."
+      ]
+    },
+    {
+      "q_id": 3,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "app_usability"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Yes, I use that.",
+        "Is everyone understanding everything in the Yulu app?"
+      ]
+    },
+    {
+      "q_id": 4,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Right now, I myself am not understanding this."
+      ]
+    },
+    {
+      "q_id": 5,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "experience_level_new"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "You are doing it for the first time, right?"
+      ]
+    },
+    {
+      "q_id": 6,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "job_understanding"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "So, that's what I am trying to do."
+      ]
+    },
+    {
+      "q_id": 7,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "company"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Which company? Which company are you working in? Sewing."
+      ]
+    },
+    {
+      "q_id": 8,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Yes, it was like that, as one pleases."
+      ]
+    },
+    {
+      "q_id": 9,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "orders_done"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "I am trying to do three or four orders right now, just checking."
+      ]
+    },
+    {
+      "q_id": 10,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "reason_low_tension",
+        "source_online"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "He doesn't have any tension, right? If he recharges it, it will work, otherwise it won't.",
+        "Online calls, excellent."
+      ]
+    }
+  ]
+}
+{
+  "call_id": "8445509.mp3",
+  "per_question": [
+    {
+      "q_id": 1,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "bike_usability"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Using a bike here is good."
+      ]
+    },
+    {
+      "q_id": 2,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "swap_time"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Ma'am, not much, just five to ten minutes.",
+        "it takes two minutes to sense. One, two minutes."
+      ]
+    },
+    {
+      "q_id": 3,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "app_usability"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Using the Lulu app application is easy, sir.",
+        "it's easy, Madam."
+      ]
+    },
+    {
+      "q_id": 4,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "No, no, it's okay, keep it."
+      ]
+    },
+    {
+      "q_id": 5,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "I have driven a Tesla in Tulu, my friend says I have driven a Tesla."
+      ]
+    },
+    {
+      "q_id": 6,
+      "sentiment": null,
+      "issue_flag": null,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": []
+    },
+    {
+      "q_id": 7,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "company"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "I use Shiv."
+      ]
+    },
+    {
+      "q_id": 8,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "First time."
+      ]
+    },
+    {
+      "q_id": 9,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "I have taken this sound. I will have to see."
+      ]
+    },
+    {
+      "q_id": 10,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Madam, is this Idariya or Murugeshwariya or HCL?"
+      ]
+    }
+  ]
+}
+{
+  "call_id": "8722180.mp3",
+  "per_question": [
+    {
+      "q_id": 1,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "bike_usability"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Is it easy to use a Yellow Bike? Yes, Madam."
+      ]
+    },
+    {
+      "q_id": 2,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "token_booking"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "do you know how to book a token to swipe the battery? Yes, that's the thing."
+      ]
+    },
+    {
+      "q_id": 3,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "app_usability"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Using the Yulr app application is easy."
+      ]
+    },
+    {
+      "q_id": 4,
+      "sentiment": null,
+      "issue_flag": null,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": []
+    },
+    {
+      "q_id": 5,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "experience_level_prior"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "we have done it before as well, sir. First thing to do."
+      ]
+    },
+    {
+      "q_id": 6,
+      "sentiment": null,
+      "issue_flag": null,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": []
+    },
+    {
+      "q_id": 7,
+      "sentiment": null,
+      "issue_flag": null,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Which company do you currently work in for delivery? Look."
+      ]
+    },
+    {
+      "q_id": 8,
+      "sentiment": null,
+      "issue_flag": null,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Part-time or full-time? Again."
+      ]
+    },
+    {
+      "q_id": 9,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "orders_done"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "How many orders are placed daily, sir? That means 10-15 students are saying."
+      ]
+    },
+    {
+      "q_id": 10,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "source_friend"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "I have a friend named Mullar."
+      ]
+    }
+  ]
+}
+{
+  "call_id": "881206.mp3",
+  "per_question": [
+    {
+      "q_id": 1,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "bike_usability"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "It runs just fine."
+      ]
+    },
+    {
+      "q_id": 2,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "How long does it take to book the token and change the battery? ₹550."
+      ]
+    },
+    {
+      "q_id": 3,
+      "sentiment": "negative",
+      "issue_flag": true,
+      "severity": "minor",
+      "meta_tags": [
+        "app_usability",
+        "performance_lag"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "sometimes the Yulu app, you know, works very slowly."
+      ]
+    },
+    {
+      "q_id": 4,
+      "sentiment": null,
+      "issue_flag": null,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": []
+    },
+    {
+      "q_id": 5,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "experience_level_new"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "I am doing it for the first time."
+      ]
+    },
+    {
+      "q_id": 6,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "job_understanding"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Yes, I have an idea."
+      ]
+    },
+    {
+      "q_id": 7,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "company"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Swiggy."
+      ]
+    },
+    {
+      "q_id": 8,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "job_type_part_time"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "We do part-time."
+      ]
+    },
+    {
+      "q_id": 9,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "₹110 to you."
+      ]
+    },
+    {
+      "q_id": 10,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "reason_cost_savings",
+        "reason_low_tension",
+        "source_friend"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "it doesn't require a license, and secondly, it can be done with less money",
+        "My friends do it, so how will I know? I'll only know from my friends."
+      ]
+    }
+  ]
+}
+{
+  "call_id": "8863425.mp3",
+  "per_question": [
+    {
+      "q_id": 1,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "bike_usability",
+        "ride_quality"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "It's easy, ma'am.",
+        "It's going well."
+      ]
+    },
+    {
+      "q_id": 2,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "swap_time"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "It takes one to two minutes, ma'am."
+      ]
+    },
+    {
+      "q_id": 3,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "app_no_issue"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "No, no."
+      ]
+    },
+    {
+      "q_id": 4,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "According to this, it is correct in this way. Okay. Correct."
+      ]
+    },
+    {
+      "q_id": 5,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "experience_level_new"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "First one. First time."
+      ]
+    },
+    {
+      "q_id": 6,
+      "sentiment": "positive",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "job_understanding"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Yes, yes."
+      ]
+    },
+    {
+      "q_id": 7,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "company"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Zomato"
+      ]
+    },
+    {
+      "q_id": 8,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "job_type_part_time",
+        "job_type_full_time"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "Right now, we do part-time, we do it full time."
+      ]
+    },
+    {
+      "q_id": 9,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [
+        "orders_done"
+      ],
+      "notes_short": null,
+      "evidence_quotes": [
+        "28 in a day."
+      ]
+    },
+    {
+      "q_id": 10,
+      "sentiment": "neutral",
+      "issue_flag": false,
+      "severity": null,
+      "meta_tags": [],
+      "notes_short": null,
+      "evidence_quotes": [
+        "it's normal here, right? There's a lot of traffic, that's why.",
+        "There were thousands of people here before."
+      ]
+    }
+  ]
+}
+
+
+=== STEP 4 (Call-level synthesis) ===
+{
+  "call_id": "5831916.mp3",
+  "overall_sentiment": "negative",
+  "happy": false,
+  "attributes": {
+    "experience_level": "experience_level_new",
+    "job_type": null,
+    "company_name": "Sewing",
+    "city": null,
+    "orders_done": 4,
+    "avg_swap_time_min": 10
+  },
+  "positives": [
+    {
+      "code": "reason_low_tension",
+      "detail": "No tension if recharged",
+      "evidence_quotes": [
+        "He doesn't have any tension, right? If he recharges it, it will work, otherwise it won't."
+      ]
+    },
+    {
+      "code": "source_online",
+      "detail": "Heard about online",
+      "evidence_quotes": [
+        "Online calls, excellent."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "code": "plan_limit_exhausted",
+      "severity": "major",
+      "detail": "Bike stopped after 200 km plan finished",
+      "evidence_quotes": [
+        "I drove the bike for 200 kilometers, and now the bike has stopped working. It is closed."
+      ]
+    },
+    {
+      "code": "token_booking",
+      "severity": "moderate",
+      "detail": "Token booking process mentioned",
+      "evidence_quotes": [
+        "It might take 10 minutes."
+      ]
+    },
+    {
+      "code": "swap_time",
+      "severity": "moderate",
+      "detail": "Swap takes 10 minutes",
+      "evidence_quotes": [
+        "It might take 10 minutes."
+      ]
+    },
+    {
+      "code": "station_closed_lunch",
+      "severity": "moderate",
+      "detail": "Shopkeeper sometimes not there",
+      "evidence_quotes": [
+        "sometimes it happens that even the shopkeeper is not there."
+      ]
+    }
+  ]
+}
+{
+  "call_id": "8445509.mp3",
+  "overall_sentiment": "positive",
+  "happy": true,
+  "attributes": {
+    "experience_level": null,
+    "job_type": null,
+    "company_name": "Shiv",
+    "city": null,
+    "orders_done": null,
+    "avg_swap_time_min": 2
+  },
+  "positives": [
+    {
+      "code": "bike_usability",
+      "detail": "bike is good",
+      "evidence_quotes": [
+        "Using a bike here is good."
+      ]
+    },
+    {
+      "code": "swap_time",
+      "detail": "swap takes 2 minutes",
+      "evidence_quotes": [
+        "it takes two minutes to sense. One, two minutes."
+      ]
+    },
+    {
+      "code": "app_usability",
+      "detail": "app is easy to use",
+      "evidence_quotes": [
+        "Using the Lulu app application is easy, sir.",
+        "it's easy, Madam."
+      ]
+    }
+  ],
+  "problems": []
+}
+{
+  "call_id": "8722180.mp3",
+  "overall_sentiment": "positive",
+  "happy": true,
+  "attributes": {
+    "experience_level": "experience_level_prior",
+    "job_type": null,
+    "company_name": null,
+    "city": null,
+    "orders_done": null,
+    "avg_swap_time_min": null
+  },
+  "positives": [
+    {
+      "code": "bike_usability",
+      "detail": "easy to use",
+      "evidence_quotes": [
+        "Is it easy to use a Yellow Bike? Yes, Madam."
+      ]
+    },
+    {
+      "code": "token_booking",
+      "detail": "knows how to book token",
+      "evidence_quotes": [
+        "do you know how to book a token to swipe the battery? Yes, that's the thing."
+      ]
+    },
+    {
+      "code": "app_usability",
+      "detail": "app is easy to use",
+      "evidence_quotes": [
+        "Using the Yulr app application is easy."
+      ]
+    },
+    {
+      "code": "experience_level_prior",
+      "detail": "has prior experience",
+      "evidence_quotes": [
+        "we have done it before as well, sir. First thing to do."
+      ]
+    },
+    {
+      "code": "source_friend",
+      "detail": "heard from friend",
+      "evidence_quotes": [
+        "I have a friend named Mullar."
+      ]
+    }
+  ],
+  "problems": []
+}
+{
+  "call_id": "881206.mp3",
+  "overall_sentiment": "positive",
+  "happy": true,
+  "attributes": {
+    "experience_level": "experience_level_new",
+    "job_type": "job_type_part_time",
+    "company_name": "Swiggy",
+    "city": null,
+    "orders_done": null,
+    "avg_swap_time_min": null
+  },
+  "positives": [
+    {
+      "code": "bike_usability",
+      "detail": "bike runs fine",
+      "evidence_quotes": [
+        "It runs just fine."
+      ]
+    },
+    {
+      "code": "reason_cost_savings",
+      "detail": "less money needed",
+      "evidence_quotes": [
+        "it doesn't require a license, and secondly, it can be done with less money"
+      ]
+    },
+    {
+      "code": "reason_low_tension",
+      "detail": "no tension",
+      "evidence_quotes": [
+        "it doesn't require a license, and secondly, it can be done with less money"
+      ]
+    },
+    {
+      "code": "source_friend",
+      "detail": "heard from friends",
+      "evidence_quotes": [
+        "My friends do it, so how will I know? I'll only know from my friends."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "code": "app_usability",
+      "severity": "minor",
+      "detail": "app works slowly",
+      "evidence_quotes": [
+        "sometimes the Yulu app, you know, works very slowly."
+      ]
+    },
+    {
+      "code": "performance_lag",
+      "severity": "minor",
+      "detail": "app slow performance",
+      "evidence_quotes": [
+        "sometimes the Yulu app, you know, works very slowly."
+      ]
+    }
+  ]
+}
+{
+  "call_id": "8863425.mp3",
+  "overall_sentiment": "positive",
+  "happy": true,
+  "attributes": {
+    "experience_level": "experience_level_new",
+    "job_type": "job_type_part_time",
+    "company_name": "Zomato",
+    "city": null,
+    "orders_done": 28,
+    "avg_swap_time_min": 2
+  },
+  "positives": [
+    {
+      "code": "bike_usability",
+      "detail": "Easy to use",
+      "evidence_quotes": [
+        "It's easy, ma'am."
+      ]
+    },
+    {
+      "code": "ride_quality",
+      "detail": "Going well",
+      "evidence_quotes": [
+        "It's going well."
+      ]
+    },
+    {
+      "code": "swap_time",
+      "detail": "Quick battery swap",
+      "evidence_quotes": [
+        "It takes one to two minutes, ma'am."
+      ]
+    },
+    {
+      "code": "app_no_issue",
+      "detail": "No app issues",
+      "evidence_quotes": [
+        "No, no."
+      ]
+    }
+  ],
+  "problems": []
+}
+
+
+=== DASHBOARD AGGREGATES ===
+{
+  "overall": {
+    "total_calls": 5,
+    "happy_count": 4,
+    "unhappy_count": 1,
+    "happy_rate": 0.8
+  },
+  "by_question_sentiment": {
+    "1": {
+      "positive": 4,
+      "neutral": 0,
+      "negative": 1,
+      "issue_count": 1
+    },
+    "2": {
+      "positive": 3,
+      "neutral": 2,
+      "negative": 0,
+      "issue_count": 1
+    },
+    "3": {
+      "positive": 3,
+      "neutral": 1,
+      "negative": 1,
+      "issue_count": 1
+    },
+    "4": {
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0,
+      "issue_count": 0
+    },
+    "5": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0,
+      "issue_count": 0
+    },
+    "6": {
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0,
+      "issue_count": 0
+    },
+    "7": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0,
+      "issue_count": 0
+    },
+    "8": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0,
+      "issue_count": 0
+    },
+    "9": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0,
+      "issue_count": 0
+    },
+    "10": {
+      "positive": 2,
+      "neutral": 3,
+      "negative": 0,
+      "issue_count": 0
+    }
+  },
+  "positives_top": [
+    {
+      "code": "bike_usability",
+      "count": 4
+    },
+    {
+      "code": "reason_low_tension",
+      "count": 2
+    },
+    {
+      "code": "swap_time",
+      "count": 2
+    },
+    {
+      "code": "app_usability",
+      "count": 2
+    },
+    {
+      "code": "source_friend",
+      "count": 2
+    },
+    {
+      "code": "source_online",
+      "count": 1
+    },
+    {
+      "code": "token_booking",
+      "count": 1
+    },
+    {
+      "code": "experience_level_prior",
+      "count": 1
+    },
+    {
+      "code": "reason_cost_savings",
+      "count": 1
+    },
+    {
+      "code": "ride_quality",
+      "count": 1
+    },
+    {
+      "code": "app_no_issue",
+      "count": 1
+    }
+  ],
+  "problems_top": [
+    {
+      "code": "plan_limit_exhausted",
+      "count": 1
+    },
+    {
+      "code": "token_booking",
+      "count": 1
+    },
+    {
+      "code": "swap_time",
+      "count": 1
+    },
+    {
+      "code": "station_closed_lunch",
+      "count": 1
+    },
+    {
+      "code": "app_usability",
+      "count": 1
+    },
+    {
+      "code": "performance_lag",
+      "count": 1
+    }
+  ],
+  "problem_matrix": {
+    "plan_limit_exhausted": {
+      "count_major": 1,
+      "count_moderate": 0,
+      "count_minor": 0
+    },
+    "token_booking": {
+      "count_major": 0,
+      "count_moderate": 1,
+      "count_minor": 0
+    },
+    "swap_time": {
+      "count_major": 0,
+      "count_moderate": 1,
+      "count_minor": 0
+    },
+    "station_closed_lunch": {
+      "count_major": 0,
+      "count_moderate": 1,
+      "count_minor": 0
+    },
+    "app_usability": {
+      "count_major": 0,
+      "count_moderate": 0,
+      "count_minor": 1
+    },
+    "performance_lag": {
+      "count_major": 0,
+      "count_moderate": 0,
+      "count_minor": 1
+    }
+  },
+  "orders_distribution": {
+    "p10": 6,
+    "p50": 16,
+    "p90": 26,
+    "mean": 16
+  },
+  "swap_time_summary": {
+    "p50": 2,
+    "p90": 8,
+    "mean": 4.7
+  },
+  "company_breakdown": {
+    "Sewing": {
+      "calls": 1,
+      "happy_rate": 0.0
+    },
+    "Shiv": {
+      "calls": 1,
+      "happy_rate": 1.0
+    },
+    "unknown": {
+      "calls": 1,
+      "happy_rate": 1.0
+    },
+    "Swiggy": {
+      "calls": 1,
+      "happy_rate": 1.0
+    },
+    "Zomato": {
+      "calls": 1,
+      "happy_rate": 1.0
+    }
+  }
+}
+
+
+=== GOOD vs BAD reasons ===
+{
+  "good_reasons": [
+    {
+      "code": "bike_usability",
+      "count": 4,
+      "examples": [
+        "Using a bike here is good.",
+        "Is it easy to use a Yellow Bike? Yes, Madam.",
+        "It runs just fine."
+      ]
+    },
+    {
+      "code": "reason_low_tension",
+      "count": 2,
+      "examples": [
+        "He doesn't have any tension, right? If he recharges it, it will work, otherwise it won't.",
+        "it doesn't require a license, and secondly, it can be done with less money"
+      ]
+    },
+    {
+      "code": "swap_time",
+      "count": 2,
+      "examples": [
+        "it takes two minutes to sense. One, two minutes.",
+        "It takes one to two minutes, ma'am."
+      ]
+    },
+    {
+      "code": "app_usability",
+      "count": 2,
+      "examples": [
+        "Using the Lulu app application is easy, sir.",
+        "Using the Yulr app application is easy."
+      ]
+    },
+    {
+      "code": "source_friend",
+      "count": 2,
+      "examples": [
+        "I have a friend named Mullar.",
+        "My friends do it, so how will I know? I'll only know from my friends."
+      ]
+    },
+    {
+      "code": "source_online",
+      "count": 1,
+      "examples": [
+        "Online calls, excellent."
+      ]
+    },
+    {
+      "code": "token_booking",
+      "count": 1,
+      "examples": [
+        "do you know how to book a token to swipe the battery? Yes, that's the thing."
+      ]
+    },
+    {
+      "code": "experience_level_prior",
+      "count": 1,
+      "examples": [
+        "we have done it before as well, sir. First thing to do."
+      ]
+    },
+    {
+      "code": "reason_cost_savings",
+      "count": 1,
+      "examples": [
+        "it doesn't require a license, and secondly, it can be done with less money"
+      ]
+    },
+    {
+      "code": "ride_quality",
+      "count": 1,
+      "examples": [
+        "It's going well."
+      ]
+    },
+    {
+      "code": "app_no_issue",
+      "count": 1,
+      "examples": [
+        "No, no."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "code": "plan_limit_exhausted",
+      "count": 1,
+      "examples": [
+        "I drove the bike for 200 kilometers, and now the bike has stopped working. It is closed."
+      ]
+    },
+    {
+      "code": "token_booking",
+      "count": 1,
+      "examples": [
+        "It might take 10 minutes."
+      ]
+    },
+    {
+      "code": "swap_time",
+      "count": 1,
+      "examples": [
+        "It might take 10 minutes."
+      ]
+    },
+    {
+      "code": "station_closed_lunch",
+      "count": 1,
+      "examples": [
+        "sometimes it happens that even the shopkeeper is not there."
+      ]
+    },
+    {
+      "code": "app_usability",
+      "count": 1,
+      "examples": [
+        "sometimes the Yulu app, you know, works very slowly."
+      ]
+    },
+    {
+      "code": "performance_lag",
+      "count": 1,
+      "examples": [
+        "sometimes the Yulu app, you know, works very slowly."
+      ]
+    }
+  ]
+}
+
+
+=== CHATBOT ANSWER ===
+[llm] step=chatbot attempt=1 tok_in=3183 tok_out=137 t_ms=4246
+{
+  "answer": "Some users report swap availability problems, such as swap stations being closed for lunch or swap times being long (up to 10 minutes). Most users are new to delivery work, as indicated by experience_level data.",
+  "metrics_used": [
+    {
+      "name": "calls_with_swap_availability_problems",
+      "value": 2,
+      "denominator": 5,
+      "rate": 0.4
+    },
+    {
+      "name": "calls_experience_level_new",
+      "value": 3,
+      "denominator": 5,
+      "rate": 0.6
+    }
+  ]
+}
